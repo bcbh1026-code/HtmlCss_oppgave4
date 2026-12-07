@@ -1,0 +1,192 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Crafing Corner</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <!-- this is header section-->
+    <!-- NAVIGATION bar at top left-->
+    <header>
+      <nav class="navbar">
+        <h2>Crafting Corner</h2>
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#booking">Booking</a></li>
+          <li><a href="#gallery">Gallery</a></li>
+          <li><a href="#feedback">Feedback</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="hero">
+      <div class="hero-text">
+        <h1>Create Cognizance<br />Explore Creativity</h1>
+
+        <p>
+          Welcome to CraftsCorner! A creative space where friends, families and
+          colleagues come together to relax, explore art and create beautiful
+          memories.
+        </p>
+
+        <a href="#booking" class="butn">Book a Workshop</a>
+      </div>
+    </section>
+
+    <!-- WORKSHOPS -->
+    <section class="workshops">
+      <h2>Explore Our Workshops</h2>
+
+      <div class="cards">
+        <div class="card">
+          <img
+            src="images/photo-1513364776144-60967b0f800f.jpeg"
+            alt="Mosaic art supplies"
+          />
+          <h3>Mosaic Art</h3>
+          <p>Create beautiful art using colorful stones.</p>
+          <h4>400 NOK</h4>
+          <a href="#booking" onclick="chooseWorkshop('Mosaic Art')">Book Now</a>
+        </div>
+
+        <div class="card">
+          <img
+            src="images/photo-1513364776144-60967b0f800f.jpeg"
+            alt="Watercolor art"
+          />
+          <h3>Watercolor Painting</h3>
+          <p>Explore colors and express your imagination.</p>
+          <h4>200 NOK</h4>
+          <a href="#booking" onclick="chooseWorkshop('Watercolor Painting')"
+            >Book Now</a
+          >
+        </div>
+
+        <div class="card">
+          <img
+            src="images/photo-1460661419201-fd4cecdf8a8b.jpeg"
+            alt="Canvas painting"
+          />
+          <h3>Canvas Painting</h3>
+          <p>Bring your creativity with acrylic paints.</p>
+          <h4>300 NOK</h4>
+          <a href="#booking" onclick="chooseWorkshop('Canvas Painting')"
+            >Book Now</a
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- BOOKING SECTION -->
+    <section id="booking" class="booking">
+      <h2>Book Your Workshop</h2>
+      <p>Choose your favorite art activity and reserve your spot today!</p>
+
+      <form id="bookingForm">
+        <input type="text" placeholder="Your Name" required />
+
+        <input type="email" placeholder="Email Address" required />
+
+        <select id="workshop" onchange="calculatePrice()" required>
+          <option value="">Select Workshop</option>
+          <option value="Mosaic Art">Mosaic Art - 400 NOK</option>
+          <option value="Watercolor Painting">
+            Watercolor Painting - 200 NOK
+          </option>
+          <option value="Canvas Painting">Canvas Painting - 300 NOK</option>
+        </select>
+
+        <input
+          type="number"
+          id="people"
+          min="1"
+          value="1"
+          onchange="calculatePrice()"
+          placeholder="Participants"
+        />
+
+        <input type="date" id="date" required />
+
+        <select required>
+          <option value="">Choose Time</option>
+          <option>12:00 PM</option>
+          <option>02:00 PM</option>
+          <option>04:00 PM</option>
+        </select>
+
+        <h3>Total: <span id="price">0 NOK</span></h3>
+
+        <button type="submit" class="butn">Submit Booking</button>
+      </form>
+    </section>
+
+    <!-- GALLERY SECTION -->
+    <section id="gallery" class="gallery">
+      <h2>Our Creative Gallery</h2>
+      <p>Creative inspiration.</p>
+
+      <div class="gallery-grid">
+        <img
+          src="images/photo-1513364776144-60967b0f800f.jpeg"
+          alt="Art supplies"
+        />
+        <img
+          src="images/photo-1460661419201-fd4cecdf8a8b.jpeg"
+          alt="Painting"
+        />
+        <img
+          src="images/photo-1455390582262-044cdead277a.jpeg"
+          alt="Creative work"
+        />
+        <img src="images/photo-1513475382585-d06e58bcb0e0.jpeg" alt="Artwork" />
+      </div>
+    </section>
+
+    <!-- FEEDBACK SECTION -->
+    <section id="feedback" class="feedback">
+      <h2>Customer Feedback</h2>
+
+      <div class="reviews">
+        <div class="review">
+          <h3>★★★★</h3>
+          <p>"I had a wonderful experience doing Moasic art with my kids."</p>
+          <b>Bhuwan – Mosaic Art</b>
+        </div>
+
+        <div class="review">
+          <h3>★★★★★</h3>
+          <p>"A beautiful experience of watercolor painting."</p>
+          <b>Harish – Watercolor Painting</b>
+        </div>
+      </div>
+
+      <h2>Share Your Experiences</h2>
+
+      <form id="feedbackForm">
+        <input type="text" placeholder="Your Name" required />
+
+        <select required>
+          <option value="">Choose Workshop</option>
+          <option>Mosaic Art</option>
+          <option>Watercolor Painting</option>
+          <option>Canvas Painting</option>
+        </select>
+
+        <textarea placeholder="Write your feedback..." required></textarea>
+
+        <button type="submit" class="btn">Submit Feedback</button>
+      </form>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+      <h2>Crafting Corner</h2>
+      <p>Create memories, enjoy art.</p>
+      <p>© 2026 Craftsvilla. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>
