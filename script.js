@@ -7,7 +7,6 @@ document
     alert("Thank you! Your booking request has been received.");
 
     this.reset();
-    calculatePrice();
   });
 
 // FEEDBACK FORM
